@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>杯杯云岛·五感探玩园 — 市级幼儿园玩教具评论专刊</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Serif+SC:wght@300;400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Playfair Display"', '"Noto Serif SC"', 'serif'],
+          serif: ['"IBM Plex Serif"', '"Noto Serif SC"', 'serif'],
+          sc: ['"Noto Serif SC"', 'serif'],
+          mono: ['"JetBrains Mono"', '"Noto Sans SC"', 'monospace'],
+        },
+        colors: {
+          ink: '#161310',
+          subink: '#3c352e',
+          cream: '#f3ede0',
+          paper: '#f7f2e7',
+          news: '#e7dfcd',
+          rule: '#cdc3ac',
+          vermilion: '#b23a26',
+        },
+      },
+    },
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #f3ede0;
+    background-image:
+      radial-gradient(rgba(22,19,16,0.10) 0.7px, transparent 0.7px),
+      radial-gradient(rgba(22,19,16,0.06) 0.7px, transparent 0.7px);
+    background-size: 14px 14px, 14px 14px;
+    background-position: 0 0, 7px 7px;
+    color: #161310;
+  }
+  .sheet {
+    background-color: #f7f2e7;
+    background-image:
+      linear-gradient(rgba(247,242,231,0.0), rgba(247,242,231,0.0)),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+    box-shadow: 0 1px 0 rgba(22,19,16,0.04), 0 24px 60px -36px rgba(22,19,16,0.55);
+  }
+  .dropcap::first-letter {
+    font-family: "Playfair Display", "Noto Serif SC", serif;
+    font-weight: 800;
+    float: left;
+    font-size: 4.4rem;
+    line-height: 0.78;
+    padding: 0.32rem 0.6rem 0 0;
+    color: #b23a26;
+  }
+  .col-body { column-gap: 2.6rem; }
+  .col-body p { margin-bottom: 0.85rem; orphans: 2; widows: 2; }
+  .col-rule { column-rule: 1px solid #cdc3ac; }
+  .smallcaps { font-variant: small-caps; letter-spacing: 0.18em; }
+  .underdot { background-image: radial-gradient(currentColor 1px, transparent 1.4px); background-size: 6px 6px; background-repeat: repeat-x; background-position: bottom; }
+  .edge { box-shadow: inset 0 0 0 1px #cdc3ac; }
+  ::selection { background: #b23a26; color: #f7f2e7; }
+  .fade { opacity: 0; transform: translateY(10px); animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  .tabnum { font-variant-numeric: tabular-nums; }
+  @media print { body { background: #fff; } .sheet { box-shadow: none; } }
+</style>
+</head>
+<body class="font-serif antialiased">
+
+<!-- ===================== UTILITY STRIP ===================== -->
+<div class="w-full bg-ink text-paper">
+  <div class="max-w-[1180px] mx-auto px-5 py-1.5 flex items-center justify-between font-mono text-[10px] sm:text-[11px] tracking-widest uppercase">
+    <span class="hidden sm:inline">原创 · 不可复制 · 现场可演示</span>
+    <span class="text-vermilion">★ 市级评审专刊 ★</span>
+    <span class="hidden sm:inline">Issue No.03 — 玩教具特辑</span>
+  </div>
+</div>
+
+<main class="max-w-[1180px] mx-auto px-3 sm:px-6 py-6 sm:py-10">
+<article class="sheet edge px-5 sm:px-10 lg:px-14 py-8 sm:py-12">
+
+  <!-- ===================== MASTHEAD ===================== -->
+  <header class="fade">
+    <div class="flex items-center justify-between font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-subink">
+      <span class="tabnum">Vol. I · No. 03</span>
+      <span class="hidden sm:inline tabnum">定价 · 一只纸杯</span>
+      <span class="tabnum">2026 年 6 月 26 日 · 星期五</span>
+    </div>
+
+    <div class="border-t-2 border-b-2 border-ink my-3 py-4 text-center">
+      <h1 class="font-display font-black tracking-tight leading-none text-ink text-[2.6rem] sm:text-[4.2rem] lg:text-[5rem]">
+        玩 教 具 <span class="text-vermilion italic">评论</span>
+      </h1>
+      <p class="font-mono text-[10px] sm:text-xs tracking-[0.42em] uppercase text-subink mt-2">The Kindergarten Toy-Making Review</p>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-subink border-b border-ink pb-2">
+      <span>原创方案专题</span><span class="text-vermilion">◆</span>
+      <span>3 套备选 · 1 套决选</span><span class="text-vermilion">◆</span>
+      <span>适用 3–6 岁</span><span class="text-vermilion">◆</span>
+      <span>五大领域融合</span>
+    </div>
+  </header>
+
+  <!-- ===================== HERO HEADLINE ===================== -->
+  <section class="mt-9 sm:mt-12 fade" style="animation-delay:.08s">
+    <p class="font-mono text-[11px] sm:text-xs uppercase tracking-[0.3em] text-vermilion mb-4">头版 · 主题立论</p>
+    <h2 class="font-display font-black text-ink leading-[0.96] tracking-tight text-[2.5rem] sm:text-[4rem] lg:text-[4.6rem]">
+      一只纸杯，<br class="hidden sm:block">能玩出 <span class="relative inline-block"><span class="line-through decoration-vermilion decoration-[3px]">一件手工</span></span>
+      <span class="italic font-bold text-vermilion">一整座课程游戏空间</span>。
+    </h2>
+    <p class="font-sc text-base sm:text-lg text-subink mt-5 max-w-[62ch] leading-relaxed">
+      把普通纸杯的 <span class="font-mono text-sm text-vermilion">盛装 · 叠高 · 传声 · 支撑 · 印迹</span> 五种物理特性，
+      系统转化为五类幼儿游戏机制 —— 一个主材料贯穿全套，二三辅材延展，搭出可看、可玩、可讲、可常态投放的「云岛探玩园」。
+    </p>
+
+    <!-- editorial meta line -->
+    <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-[11px] uppercase tracking-widest text-subink border-t border-b border-rule py-3">
+      <span>撰文 / <span class="text-ink">玩教具设计组</span></span>
+      <span class="text-vermilion">|</span>
+      <span>栏目 / <span class="text-ink">原创参赛方案</span></span>
+      <span class="text-vermilion">|</span>
+      <span>字数 / <span class="text-ink tabnum">长版全文</span></span>
+      <span class="text-vermilion">|</span>
+      <span>页码 / <span class="text-ink tabnum">A1 – A4</span></span>
+    </div>
+  </section>
+
+  <!-- ===================== LEAD / 导语 ===================== -->
+  <section class="mt-9 fade" style="animation-delay:.12s">
+    <div class="col-body col-rule sm:[column-count:2] text-[15px] leading-[1.75] text-ink/90 font-sc">
+      <p class="dropcap">本专刊围绕「市级幼儿园玩教具制作比赛」常见评审点而设计，核心逻辑十分清晰：一个主材料贯穿全套作品，二到三种辅材辅助延展，最终形成可布置、可展示、可操作的教学游戏空间，既兼顾现场展示效果，又保住幼儿真实的游戏价值。</p>
+      <p>方案统一面向 3–6 岁幼儿，强调多领域融合与教师落地实施的便利性。下文先呈现 <span class="font-medium">3 套原创方向</span>，再从中决选出最具竞争力的 <span class="text-vermilion font-medium">1 套</span> 并说明理由，最后对入选方案做完整展开 —— 从材料清单、空间布局、分区玩法，到安全、陈列与现场讲解。</p>
+      <p class="font-mono text-[12px] text-subink mt-1">— 评审视角：看得懂 · 记得住 · 觉得能推广。</p>
+    </div>
+  </section>
+
+  <!-- ornament divider -->
+  <div class="flex items-center justify-center gap-4 my-10 text-vermilion">
+    <span class="h-px w-24 bg-rule"></span>
+    <span class="font-display text-xl">❧</span>
+    <span class="font-mono text-[11px] tracking-[0.4em] uppercase text-subink">第 一 部 分 · 三 套 原 创 方 向</span>
+    <span class="font-display text-xl">❧</span>
+    <span class="h-px w-24 bg-rule"></span>
+  </div>
+
+  <!-- ===================== 第一部分 标题 ===================== -->
+  <section class="fade">
+    <h3 class="font-display font-extrabold text-ink text-3xl sm:text-4xl leading-tight">提案上版：三种主材料，三座游戏小城</h3>
+    <p class="font-sc text-subink mt-2 max-w-[60ch]">每套方案均按比赛评审项逐条展开：主题立意、材料配置、空间构想、分区玩法、领域融合、制作难度、展示效果、创新亮点与参赛理由。</p>
+  </section>
+
+  <!-- ========== 方案一 ========== -->
+  <section class="mt-8 border-t-4 border-ink pt-6 fade">
+    <div class="flex items-start gap-4">
+      <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 bg-ink text-paper font-display font-black text-2xl sm:text-3xl flex items-center justify-center">01</div>
+      <div>
+        <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion">提案一 · 主材料：纸杯</p>
+        <h4 class="font-display font-extrabold text-ink text-3xl sm:text-[2.6rem] leading-none mt-1">杯杯云岛 · 五感探玩园</h4>
+      </div>
+    </div>
+
+    <!-- meta strip -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-rule border border-rule mt-5 font-mono">
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">主材料</p><p class="text-ink text-sm mt-1 font-sc">纸杯</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">辅助材料</p><p class="text-ink text-sm mt-1 font-sc">棉绳 · 雪糕棒 · 圆点贴/魔术贴</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">适用年龄</p><p class="text-ink text-sm mt-1 tabnum">3 – 6 岁</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">制作难度</p><p class="text-vermilion text-sm mt-1 font-sc">低 — 中</p></div>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-7 mt-6">
+      <!-- left: narrative -->
+      <div class="lg:col-span-2 font-sc text-[15px] leading-[1.75] text-ink/90">
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">核心主题</span><br>把普通纸杯的「盛装、叠高、传声、支撑、印迹」五种特性，变成一座可探索的「云岛游戏空间」。</p>
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">整体空间构想</span><br>以马卡龙色纸杯搭出「云塔、杯桥、传声线、花窗墙」，形成一座可看、可玩、可讲的云岛展台。</p>
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">展示效果</span><br>色彩轻快、层次丰富，远看有「杯塔天际线」，近看每区都有清晰操作点。</p>
+        <p><span class="smallcaps font-mono text-vermilion text-xs">创新亮点</span><br>不是做纸杯手工，而是把<span class="underdot text-ink">一种材料的五种物理属性</span>系统转化为五类游戏机制。</p>
+      </div>
+      <!-- right: pull quote -->
+      <aside class="border-l-2 border-vermilion pl-5 flex flex-col justify-center">
+        <p class="font-display italic text-ink text-xl sm:text-2xl leading-snug">「材料便宜，逻辑清楚，孩子上手快 —— 既能现场演示，又能体现常态化投放价值。」</p>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mt-3">— 参赛理由 · 提案一</p>
+      </aside>
+    </div>
+
+    <!-- 五区玩法 -->
+    <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion mt-7 mb-3">五区具体玩法 · 功能区设置</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-rule border border-rule">
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">数学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>数卡搭杯塔：按数字搭出对应高度</li>
+          <li>大中小回家：按杯口大小、颜色、规律排序</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">科学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>纸杯电话：比较绳子松紧、长短对传声的影响</li>
+          <li>承重小实验：纸杯做桥墩、雪糕棒做桥面比稳固</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">建构区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>云桥搭建：用纸杯和木棒搭拱桥、小屋、灯塔</li>
+          <li>最高塔挑战：合作搭出不倒的高塔</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">语言区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>角色杯讲故事：表情杯 + 场景卡组合成故事</li>
+          <li>悄悄话接力：两两合作传递口令</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">艺术区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>杯底印花：用杯底拓印花朵、云纹</li>
+          <li>杯身装饰风铃：做悬挂小作品布置展墙</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 领域融合 -->
+    <div class="grid sm:grid-cols-5 gap-2 mt-4 font-sc text-[13px]">
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">健康</span><br>抓握 · 叠搭 · 搬运 · 协调操作</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">语言</span><br>讲述 · 倾听 · 表达 · 复述</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">社会</span><br>合作搭建 · 轮流操作 · 共同完成</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">科学</span><br>声音传播 · 平衡支撑 · 结构稳定</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">艺术</span><br>图案组合 · 色彩装饰 · 审美表现</div>
+    </div>
+  </section>
+
+  <!-- ========== 方案二 ========== -->
+  <section class="mt-12 border-t-4 border-ink pt-6 fade">
+    <div class="flex items-start gap-4">
+      <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 bg-ink text-paper font-display font-black text-2xl sm:text-3xl flex items-center justify-center">02</div>
+      <div>
+        <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion">提案二 · 主材料：木夹</p>
+        <h4 class="font-display font-extrabold text-ink text-3xl sm:text-[2.6rem] leading-none mt-1">夹夹邮局 · 小城总动员</h4>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-rule border border-rule mt-5 font-mono">
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">主材料</p><p class="text-ink text-sm mt-1 font-sc">大号木夹 / 塑料晾衣夹</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">辅助材料</p><p class="text-ink text-sm mt-1 font-sc">麻绳 · 牛皮卡纸 · 瓦楞纸底板</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">适用年龄</p><p class="text-ink text-sm mt-1 tabnum">3 – 6 岁</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">制作难度</p><p class="text-vermilion text-sm mt-1 font-sc">中</p></div>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-7 mt-6">
+      <div class="lg:col-span-2 font-sc text-[15px] leading-[1.75] text-ink/90">
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">核心主题</span><br>围绕「夹、挂、排、连、传递」设计一座儿童邮局，把木夹变成分拣、建构、表达、合作的核心工具。</p>
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">整体空间构想</span><br>用绳线搭成「邮路网」，用夹子做邮差工具、排序工具和建构件，形成一条可操作的邮局小街。</p>
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">展示效果</span><br>牛皮纸邮局风格鲜明，绳路悬挂有空间感，识别度高。</p>
+        <p><span class="smallcaps font-mono text-vermilion text-xs">创新亮点</span><br>把「木夹的弹力与夹持功能」转化为课程核心，不只是装饰性材料。</p>
+      </div>
+      <aside class="border-l-2 border-vermilion pl-5 flex flex-col justify-center">
+        <p class="font-display italic text-ink text-xl sm:text-2xl leading-snug">「主题新、故事感强、社会领域突出，评委容易记住 —— 但需提前处理夹子松紧，保障小班操作体验。」</p>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mt-3">— 参赛理由 · 提案二</p>
+      </aside>
+    </div>
+
+    <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion mt-7 mb-3">五区具体玩法 · 功能区设置</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-rule border border-rule">
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">数学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>数字信箱：把相应数量的卡片夹到对应数字邮箱</li>
+          <li>规律排夹：按颜色、大小规律夹出序列</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">语言区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>故事投递窗：把图片卡按顺序夹上故事绳</li>
+          <li>词图配对：把词卡夹到对应图片上</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">社会区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>小小邮差送件：按颜色地址把「邮件」送到点位</li>
+          <li>值班合作：两人一组完成分拣、投递、回收</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">科学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>谁夹得更稳：比较不同夹法固定卡片的效果</li>
+          <li>松绳紧绳比一比：观察绳线松紧对悬挂稳定性的影响</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">建构美工区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>夹夹造型：夹出花朵、小虫、房子</li>
+          <li>夹桥夹塔：用夹子和卡纸搭小桥、围栏、机器人</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid sm:grid-cols-5 gap-2 mt-4 font-sc text-[13px]">
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">健康</span><br>手指力量 · 精细动作</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">语言</span><br>叙事表达 · 图文配对</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">社会</span><br>角色扮演 · 任务协作 · 规则意识</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">科学</span><br>夹力 · 张力 · 稳定性比较</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">艺术</span><br>造型组合 · 创意表现</div>
+    </div>
+  </section>
+
+  <!-- ========== 方案三 ========== -->
+  <section class="mt-12 border-t-4 border-ink pt-6 fade">
+    <div class="flex items-start gap-4">
+      <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 bg-ink text-paper font-display font-black text-2xl sm:text-3xl flex items-center justify-center">03</div>
+      <div>
+        <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion">提案三 · 主材料：瓦楞纸</p>
+        <h4 class="font-display font-extrabold text-ink text-3xl sm:text-[2.6rem] leading-none mt-1">楞楞森林 · 工程建造营</h4>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-rule border border-rule mt-5 font-mono">
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">主材料</p><p class="text-ink text-sm mt-1 font-sc">瓦楞纸</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">辅助材料</p><p class="text-ink text-sm mt-1 font-sc">纸筒 · 麻绳 · 魔术贴圆点</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">适用年龄</p><p class="text-ink text-sm mt-1 tabnum">3 – 6 岁</p></div>
+      <div class="bg-paper p-3"><p class="text-[10px] uppercase tracking-widest text-subink">制作难度</p><p class="text-vermilion text-sm mt-1 font-sc">中 — 偏高</p></div>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-7 mt-6">
+      <div class="lg:col-span-2 font-sc text-[15px] leading-[1.75] text-ink/90">
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">核心主题</span><br>利用瓦楞纸的「插、折、卷、垒、压纹」特性，搭出一座森林工程营地。</p>
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">整体空间构想</span><br>整个展位做成森系工坊，前区可搭桥，后区可布路，中间可做纹理艺术和动物任务。</p>
+        <p class="mb-3"><span class="smallcaps font-mono text-vermilion text-xs">展示效果</span><br>整体统一、自然感强，适合做大场景。</p>
+        <p><span class="smallcaps font-mono text-vermilion text-xs">创新亮点</span><br>突出瓦楞纸「结构性 + 纹理性」双重价值，既能建构又能做艺术。</p>
+      </div>
+      <aside class="border-l-2 border-vermilion pl-5 flex flex-col justify-center">
+        <p class="font-display italic text-ink text-xl sm:text-2xl leading-snug">「环保导向好、成套感强 —— 但切割与插槽处理要更细，制作工作量略大。」</p>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mt-3">— 参赛理由 · 提案三</p>
+      </aside>
+    </div>
+
+    <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion mt-7 mb-3">五区具体玩法 · 功能区设置</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-rule border border-rule">
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">建构区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>树桥搭建：把插槽板拼成桥和小屋</li>
+          <li>洞洞树屋：用纸筒和瓦楞片搭动物藏身处</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">科学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>斜坡快慢实验：比较不同坡度、长度的滚动速度</li>
+          <li>哪种支架更稳：比较平放、折叠、卷筒支撑效果</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">数学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>树轮排序：按大小、层数、数量排瓦楞纸环</li>
+          <li>规律拼排：按颜色和形状完成图形序列</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">语言社会区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>动物寻路：按方向卡铺出回家路线</li>
+          <li>合作讲方案：说清「从哪儿走、为什么这样搭」</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">艺术区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>瓦楞拓印：做树皮、草地纹理画</li>
+          <li>森林拼贴：把边角料拼成花、叶、鸟</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid sm:grid-cols-5 gap-2 mt-4 font-sc text-[13px]">
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">健康</span><br>搬搭插接 · 手眼协调</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">语言</span><br>表达路线 · 讲述建构思路</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">社会</span><br>协商 · 分工 · 合作</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">科学</span><br>结构稳定 · 滚动与支撑比较</div>
+      <div class="border border-rule p-3"><span class="font-mono text-vermilion text-[11px]">艺术</span><br>纹理审美 · 构图表现</div>
+    </div>
+  </section>
+
+  <!-- ornament divider -->
+  <div class="flex items-center justify-center gap-4 my-11 text-vermilion">
+    <span class="h-px w-24 bg-rule"></span>
+    <span class="font-display text-xl">✦</span>
+    <span class="font-mono text-[11px] tracking-[0.4em] uppercase text-subink">第 二 部 分 · 评 审 决 选</span>
+    <span class="font-display text-xl">✦</span>
+    <span class="h-px w-24 bg-rule"></span>
+  </div>
+
+  <!-- ===================== 第二部分 决选 ===================== -->
+  <section class="fade">
+    <div class="bg-ink text-paper px-6 sm:px-9 py-7 sm:py-9">
+      <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-vermilion">社论 · 决选公告</p>
+      <h3 class="font-display font-black text-paper text-3xl sm:text-[3rem] leading-none mt-2">最具竞争力的，是<span class="text-vermilion"> 提案一</span></h3>
+      <p class="font-sc text-paper/85 text-lg mt-3">推荐方案：《杯杯云岛 · 五感探玩园》</p>
+    </div>
+
+    <!-- 7 reasons grid -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-rule border border-rule mt-6">
+      <div class="bg-paper p-5">
+        <p class="font-mono text-vermilion text-xs tracking-widest">01 / 创新性</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">不是常见「纸杯做个小玩具」，而是把纸杯五种属性拆成五类玩法，逻辑完整。</p>
+      </div>
+      <div class="bg-paper p-5">
+        <p class="font-mono text-vermilion text-xs tracking-widest">02 / 成套性</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">纸杯最容易同时做出桌面操作、立面展示、悬挂装置、地面建构四个层次。</p>
+      </div>
+      <div class="bg-paper p-5">
+        <p class="font-mono text-vermilion text-xs tracking-widest">03 / 教育性</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">五大领域都能自然嵌入，不生硬，活动内容丰富。</p>
+      </div>
+      <div class="bg-paper p-5">
+        <p class="font-mono text-vermilion text-xs tracking-widest">04 / 可操作性</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">3–6 岁都能玩，小、中、大班都方便分层投放。</p>
+      </div>
+      <div class="bg-paper p-5">
+        <p class="font-mono text-vermilion text-xs tracking-widest">05 / 展示效果</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">马卡龙色、云岛主题、杯塔与传声线都很抓眼，远看近看都有亮点。</p>
+      </div>
+      <div class="bg-paper p-5">
+        <p class="font-mono text-vermilion text-xs tracking-widest">06 / 制作可行性</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">材料成本低，采购容易，教师制作压力适中。</p>
+      </div>
+      <div class="bg-paper p-5 lg:col-span-3">
+        <p class="font-mono text-vermilion text-xs tracking-widest">07 / 评委接受度</p>
+        <p class="font-sc text-[14px] text-ink/90 mt-2 leading-relaxed">材料 familiar，但呈现方式不普通 —— 属于「看得懂、记得住、觉得能推广」的类型。</p>
+      </div>
+    </div>
+
+    <!-- 补充判断 -->
+    <div class="mt-6 grid sm:grid-cols-2 gap-5">
+      <div class="border-l-2 border-ink pl-4">
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mb-1">补充判断 · 关于提案二</p>
+        <p class="font-sc text-[14px] text-ink/90 leading-relaxed">原创度很高，但夹子对小年龄幼儿有<span class="underdot text-ink">力量门槛</span>。</p>
+      </div>
+      <div class="border-l-2 border-ink pl-4">
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mb-1">补充判断 · 关于提案三</p>
+        <p class="font-sc text-[14px] text-ink/90 leading-relaxed">结构完整，但在市级赛场上不如提案一「<span class="underdot text-ink">远看就亮</span>」。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ornament divider -->
+  <div class="flex items-center justify-center gap-4 my-11 text-vermilion">
+    <span class="h-px w-20 bg-rule"></span>
+    <span class="font-display text-xl">❧</span>
+    <span class="font-mono text-[11px] tracking-[0.36em] uppercase text-subink">第 三 部 分 · 入 选 方 案 详 细 展 开</span>
+    <span class="font-display text-xl">❧</span>
+    <span class="h-px w-20 bg-rule"></span>
+  </div>
+
+  <!-- ===================== 第三部分 ===================== -->
+  <!-- 作品总标题 + 设计理念 -->
+  <section class="fade">
+    <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion">第三部分 · §01 作品总标题 / §02 设计理念</p>
+    <h3 class="font-display font-black text-ink text-3xl sm:text-[3rem] leading-none mt-2">《杯杯云岛 · 五感探玩园》</h3>
+    <div class="col-body col-rule sm:[column-count:2] mt-5 font-sc text-[15px] leading-[1.78] text-ink/90">
+      <p class="dropcap">从幼儿生活中最常见的纸杯出发，不把它当一次性用品，而把它看成可盛装、套叠、传声、支撑、印画的低结构材料。通过少量辅材，把「一个纸杯」延展成「一个游戏空间」，让幼儿在操作中同时获得建构、表达、探究、审美和合作经验。</p>
+      <p>设计始终守住一条底线：展陈底板只是承载，不改变「纸杯为主材」的核心逻辑 —— 一种材料，衍生一整套课程游戏空间。</p>
+    </div>
+  </section>
+
+  <!-- §03 材料清单 -->
+  <section class="mt-9 fade">
+    <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§03</span>材料清单</h4>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-rule border border-rule mt-4">
+      <div class="bg-paper p-4">
+        <p class="font-mono text-vermilion text-xs tracking-widest">核心材料</p>
+        <ul class="font-sc text-[13px] text-ink/90 mt-2 space-y-1 list-disc list-inside marker:text-vermilion">
+          <li>大、中、小三种纸杯 <span class="font-mono text-vermilion tabnum">约 200–300 个</span></li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-mono text-vermilion text-xs tracking-widest">辅助材料</p>
+        <ul class="font-sc text-[13px] text-ink/90 mt-2 space-y-1 list-disc list-inside marker:text-vermilion">
+          <li>棉绳 <span class="font-mono text-vermilion tabnum">20–30 米</span></li>
+          <li>雪糕棒 <span class="font-mono text-vermilion tabnum">100–150 根</span></li>
+          <li>圆点贴 / 魔术贴 若干</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-mono text-vermilion text-xs tracking-widest">常规耗材</p>
+        <ul class="font-sc text-[13px] text-ink/90 mt-2 space-y-1 list-disc list-inside marker:text-vermilion">
+          <li>颜料 · 记号笔</li>
+          <li>透明胶 · 热熔胶</li>
+          <li>任务卡打印纸</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-mono text-vermilion text-xs tracking-widest">展陈承载材料</p>
+        <ul class="font-sc text-[13px] text-ink/90 mt-2 space-y-1 list-disc list-inside marker:text-vermilion">
+          <li>KT 板 / 瓦楞底板</li>
+          <li>桌面收纳盒</li>
+          <li>立式背板</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- §04 空间布局 -->
+  <section class="mt-9 fade">
+    <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§04</span>整体空间布局说明</h4>
+    <div class="grid lg:grid-cols-2 gap-7 mt-4 items-center">
+      <p class="font-sc text-[15px] leading-[1.8] text-ink/90">
+        按常规比赛展位，可设计成<span class="underdot text-ink">一块主背景墙 + 一张长桌 + 一处前置地面建构位</span>。背景墙中间做「云岛主景」，挂 2 组纸杯电话和 1 组装饰风铃；桌面左侧放科学区、数学区，中间放语言区，右侧放艺术区；桌前地面或矮台放建构区的大型杯桥和杯塔 —— 形成<span class="text-vermilion font-medium">前中后、高中低三层</span>展示。
+      </p>
+      <!-- SVG 平面示意 -->
+      <figure class="border border-rule bg-paper p-4">
+        <svg viewBox="0 0 360 220" class="w-full h-auto" role="img" aria-label="展位平面示意：背景墙、长桌、前置地面建构位">
+          <rect x="6" y="6" width="348" height="208" fill="none" stroke="#cdc3ac" stroke-width="1"/>
+          <!-- 背景墙 -->
+          <rect x="24" y="20" width="312" height="34" fill="#161310"/>
+          <text x="180" y="42" fill="#f7f2e7" font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle" letter-spacing="2">主 背 景 墙 · 云 岛 主 景</text>
+          <!-- 长桌 -->
+          <rect x="24" y="78" width="312" height="64" fill="none" stroke="#161310" stroke-width="1.5"/>
+          <line x1="102" y1="78" x2="102" y2="142" stroke="#cdc3ac"/>
+          <line x1="180" y1="78" x2="180" y2="142" stroke="#cdc3ac"/>
+          <line x1="258" y1="78" x2="258" y2="142" stroke="#cdc3ac"/>
+          <text x="63" y="114" fill="#161310" font-family="Noto Serif SC, serif" font-size="10" text-anchor="middle">科学/数学</text>
+          <text x="141" y="114" fill="#161310" font-family="Noto Serif SC, serif" font-size="10" text-anchor="middle">语言</text>
+          <text x="219" y="114" fill="#161310" font-family="Noto Serif SC, serif" font-size="10" text-anchor="middle">语言</text>
+          <text x="297" y="114" fill="#161310" font-family="Noto Serif SC, serif" font-size="10" text-anchor="middle">艺术</text>
+          <!-- 地面建构位 -->
+          <rect x="96" y="162" width="168" height="40" fill="#b23a26" opacity="0.12" stroke="#b23a26" stroke-width="1.2"/>
+          <text x="180" y="186" fill="#b23a26" font-family="Noto Serif SC, serif" font-size="11" text-anchor="middle" font-weight="600">前置地面建构位 · 杯桥/杯塔</text>
+          <!-- 风铃/电话标记 -->
+          <circle cx="96" cy="37" r="4" fill="#b23a26"/><circle cx="180" cy="37" r="4" fill="#b23a26"/><circle cx="264" cy="37" r="4" fill="#b23a26"/>
+        </svg>
+        <figcaption class="font-mono text-[10px] text-subink mt-2 text-center">▲ 展位平面示意 · 高中低三层布局</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- §05 各分区详细设计 -->
+  <section class="mt-9 fade">
+    <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§05</span>各分区详细设计</h4>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-rule border border-rule mt-4">
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink text-sm">数学区</p>
+        <p class="font-mono text-[10px] text-vermilion tracking-wider">杯塔数阵馆</p>
+        <p class="font-sc text-[12.5px] text-ink/85 mt-2 leading-relaxed">用不同大小纸杯、数字卡、颜色点卡组成任务盘，突出排序、对应、比较。</p>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink text-sm">科学区</p>
+        <p class="font-mono text-[10px] text-vermilion tracking-wider">传声风站</p>
+        <p class="font-sc text-[12.5px] text-ink/85 mt-2 leading-relaxed">做可调节长度的纸杯电话架，并配置「桥墩承重台」。</p>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink text-sm">建构区</p>
+        <p class="font-mono text-[10px] text-vermilion tracking-wider">云塔工程营</p>
+        <p class="font-sc text-[12.5px] text-ink/85 mt-2 leading-relaxed">准备纸杯、木棒、挑战卡，鼓励搭桥、搭塔、搭门洞。</p>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink text-sm">语言区</p>
+        <p class="font-mono text-[10px] text-vermilion tracking-wider">故事悄悄港</p>
+        <p class="font-sc text-[12.5px] text-ink/85 mt-2 leading-relaxed">把纸杯做成角色杯、表情杯、情境杯，配简单故事图卡。</p>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink text-sm">艺术区</p>
+        <p class="font-mono text-[10px] text-vermilion tracking-wider">杯底花窗屋</p>
+        <p class="font-sc text-[12.5px] text-ink/85 mt-2 leading-relaxed">展示幼儿完成的印花作品、杯身装饰作品，并保留现场体验位置。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- §06 核心玩法 -->
+  <section class="mt-9 fade">
+    <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§06</span>每个分区的核心玩法</h4>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-rule border border-rule mt-4">
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">数学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>按数搭塔：看到数字 3 就搭 3 层</li>
+          <li>杯口排队：按大中小、颜色、规律摆放</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">科学区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>听得见吗：比较绳子拉直和松弛时的传声差异</li>
+          <li>桥墩承重：两墩、三墩、倒放正放哪种更稳</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">建构区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>过云桥：按任务卡搭能让「小动物」通过的桥</li>
+          <li>最高塔挑战：两人合作搭出不倒塔</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">语言区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>角色杯编故事：抽角色杯和场景卡进行讲述</li>
+          <li>悄悄话接力：把一句口令准确传给同伴</li>
+        </ul>
+      </div>
+      <div class="bg-paper p-4">
+        <p class="font-display font-bold text-ink">艺术区</p>
+        <ul class="font-sc text-[13px] text-ink/85 mt-2 space-y-1.5 list-disc list-inside marker:text-vermilion">
+          <li>杯底印花：用圆形杯底组合出花朵、云团、太阳</li>
+          <li>装饰风铃：给杯身贴点、画线、穿绳悬挂</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- §07 教师组织 + §08 分层 -->
+  <section class="mt-9 grid lg:grid-cols-2 gap-8 fade">
+    <div>
+      <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§07</span>教师如何组织幼儿活动</h4>
+      <p class="font-sc text-[14.5px] leading-[1.8] text-ink/90 mt-4">先用 3 分钟整体导入，介绍「今天我们一起登上杯杯云岛」；再按区域投放<span class="underdot text-ink">任务卡</span>，让幼儿自主选择。教师主要做三件事：</p>
+      <ol class="mt-3 space-y-2 font-sc text-[14px] text-ink/90">
+        <li class="flex gap-3"><span class="font-mono text-vermilion font-bold">①</span><span><b>提问引导</b>：「你为什么这么搭？」</span></li>
+        <li class="flex gap-3"><span class="font-mono text-vermilion font-bold">②</span><span><b>鼓励合作</b>：「能不能两个人一起完成？」</span></li>
+        <li class="flex gap-3"><span class="font-mono text-vermilion font-bold">③</span><span><b>帮助表达</b>：引导幼儿把结果说出来、展示出来</span></li>
+      </ol>
+      <p class="font-display italic text-ink text-lg mt-4 border-l-2 border-vermilion pl-4">现场讲解时，可强调「教师退后，材料前置，任务分层」的组织思路。</p>
+    </div>
+    <div>
+      <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§08</span>不同年龄层如何分层使用</h4>
+      <div class="mt-4 space-y-3">
+        <div class="flex gap-4 items-start border border-rule p-3">
+          <span class="font-mono text-vermilion font-bold text-sm shrink-0 tabnum">3–4 岁</span>
+          <p class="font-sc text-[13.5px] text-ink/90 leading-relaxed">重点玩排序、套叠、悄悄话、简单印花，任务以单一步骤为主。</p>
+        </div>
+        <div class="flex gap-4 items-start border border-rule p-3">
+          <span class="font-mono text-vermilion font-bold text-sm shrink-0 tabnum">4–5 岁</span>
+          <p class="font-sc text-[13.5px] text-ink/90 leading-relaxed">增加数字对应、两步建构、两张图卡连贯讲述。</p>
+        </div>
+        <div class="flex gap-4 items-start border border-rule p-3">
+          <span class="font-mono text-vermilion font-bold text-sm shrink-0 tabnum">5–6 岁</span>
+          <p class="font-sc text-[13.5px] text-ink/90 leading-relaxed">加入规律挑战、稳定结构挑战、传声比较记录、多人合作编故事。</p>
+        </div>
+      </div>
+      <p class="font-mono text-[11px] text-subink mt-3 mb-2">任务卡分层 · 让评委一眼看懂分层设计</p>
+      <div class="flex flex-wrap gap-2">
+        <span class="font-sc text-[13px] px-3 py-1 border border-rule"><span class="inline-block w-2.5 h-2.5 rounded-full align-middle mr-1.5" style="background:#5a86c4"></span>蓝色基础卡</span>
+        <span class="font-sc text-[13px] px-3 py-1 border border-rule"><span class="inline-block w-2.5 h-2.5 rounded-full align-middle mr-1.5" style="background:#d9a514"></span>黄色提升卡</span>
+        <span class="font-sc text-[13px] px-3 py-1 border border-rule"><span class="inline-block w-2.5 h-2.5 rounded-full align-middle mr-1.5" style="background:#b23a26"></span>红色挑战卡</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- §09 安全 + §10 陈列 -->
+  <section class="mt-9 grid lg:grid-cols-2 gap-8 fade">
+    <div>
+      <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§09</span>安全性说明</h4>
+      <ul class="mt-4 space-y-2 font-sc text-[14px] text-ink/90">
+        <li class="flex gap-3"><span class="text-vermilion">✓</span>纸杯选圆口无毛边款</li>
+        <li class="flex gap-3"><span class="text-vermilion">✓</span>绳子长度控制，避免缠绕过长</li>
+        <li class="flex gap-3"><span class="text-vermilion">✓</span>雪糕棒边缘提前打磨</li>
+        <li class="flex gap-3"><span class="text-vermilion">✓</span>固定处避免订书针外露</li>
+        <li class="flex gap-3"><span class="text-vermilion">✓</span>所有立面和高塔都做底座加固</li>
+        <li class="flex gap-3"><span class="text-vermilion">✓</span>小班使用时以大号杯、宽绳为主，降低操作难度</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§10</span>展示时的陈列建议</h4>
+      <p class="font-mono text-[11px] text-subink mt-4 mb-2">主色调建议 · 马卡龙四色</p>
+      <div class="flex flex-wrap gap-3 mb-4">
+        <span class="font-sc text-[13px] flex items-center gap-2"><span class="w-6 h-6 rounded-full border border-rule" style="background:#a8d2e8"></span>浅蓝</span>
+        <span class="font-sc text-[13px] flex items-center gap-2"><span class="w-6 h-6 rounded-full border border-rule" style="background:#f5e3a3"></span>奶黄</span>
+        <span class="font-sc text-[13px] flex items-center gap-2"><span class="w-6 h-6 rounded-full border border-rule" style="background:#f4a79c"></span>珊瑚粉</span>
+        <span class="font-sc text-[13px] flex items-center gap-2"><span class="w-6 h-6 rounded-full border border-rule" style="background:#a9ddc2"></span>薄荷绿</span>
+      </div>
+      <ul class="space-y-2 font-sc text-[14px] text-ink/90">
+        <li class="flex gap-3"><span class="text-vermilion">●</span>每个区都放：区牌 + 1 张玩法图 + 1 件幼儿成品或过程照片</li>
+        <li class="flex gap-3"><span class="text-vermilion">●</span>中间必须有一个「远看能抓眼」的主景：杯塔云门或纸杯电话弧线</li>
+        <li class="flex gap-3"><span class="text-vermilion">●</span>桌面不要铺满，留出真正可操作的位置 —— 让评委看到「它不是摆拍作品」</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- §11 亮点 -->
+  <section class="mt-9 fade">
+    <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§11</span>作品亮点提炼</h4>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-rule border border-rule mt-4">
+      <div class="bg-ink text-paper p-5"><p class="font-display font-bold text-lg text-vermilion">一材多玩</p><p class="font-sc text-[13px] text-paper/85 mt-2 leading-relaxed">一个纸杯衍生五类活动机制。</p></div>
+      <div class="bg-paper p-5"><p class="font-display font-bold text-lg text-ink">空间成套</p><p class="font-sc text-[13px] text-ink/85 mt-2 leading-relaxed">不是单件手工，而是完整探玩环境。</p></div>
+      <div class="bg-paper p-5"><p class="font-display font-bold text-lg text-ink">低成本高呈现</p><p class="font-sc text-[13px] text-ink/85 mt-2 leading-relaxed">材料常见，但舞台感强。</p></div>
+      <div class="bg-paper p-5"><p class="font-display font-bold text-lg text-ink">可赛可用</p><p class="font-sc text-[13px] text-ink/85 mt-2 leading-relaxed">适合比赛展示，也能回班级常态投放。</p></div>
+      <div class="bg-paper p-5"><p class="font-display font-bold text-lg text-ink">分层清楚</p><p class="font-sc text-[13px] text-ink/85 mt-2 leading-relaxed">3–6 岁都能找到对应玩法。</p></div>
+    </div>
+  </section>
+
+  <!-- §12 简介 -->
+  <section class="mt-9 fade">
+    <h4 class="font-display font-extrabold text-ink text-2xl border-b-2 border-ink pb-2"><span class="font-mono text-vermilion text-sm mr-2">§12</span>可直接用于比赛申报 / 现场讲解的简介</h4>
+    <blockquote class="mt-5 bg-news/60 border-l-4 border-vermilion px-6 py-6">
+      <p class="font-sc text-[15.5px] leading-[1.9] text-ink/90 max-w-[68ch]">
+        《杯杯云岛 · 五感探玩园》以生活中常见的纸杯为核心材料，结合棉绳、雪糕棒等低成本辅材，围绕纸杯「盛装、叠高、传声、支撑、印迹」五种特性，创设数学、科学、建构、语言、艺术五大探玩区域。幼儿在搭、排、听、说、印、饰的过程中，获得多领域整合发展。作品既突出低结构材料的开放性，又兼顾比赛现场的空间美感与幼儿真实操作性，体现了「<span class="text-vermilion font-medium">一种材料衍生一整套课程游戏空间</span>」的设计思路。
+      </p>
+    </blockquote>
+  </section>
+
+  <!-- ===================== 后续扩展 ===================== -->
+  <section class="mt-11 border-t-2 border-dashed border-rule pt-7 fade">
+    <p class="font-mono text-[11px] uppercase tracking-[0.25em] text-vermilion">栏目预告 · 后续可继续扩展的配套内容</p>
+    <h4 class="font-display font-extrabold text-ink text-2xl mt-1">下期可续：让方案直接变成参赛材料</h4>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2 mt-4">
+      <div class="border border-rule p-4 font-sc text-[13.5px] text-ink/90"><span class="font-mono text-vermilion text-xs">A.</span><br>参赛展板文案</div>
+      <div class="border border-rule p-4 font-sc text-[13.5px] text-ink/90"><span class="font-mono text-vermilion text-xs">B.</span><br>分区标签牌文字</div>
+      <div class="border border-rule p-4 font-sc text-[13.5px] text-ink/90"><span class="font-mono text-vermilion text-xs">C.</span><br>玩法任务卡文案</div>
+      <div class="border border-rule p-4 font-sc text-[13.5px] text-ink/90"><span class="font-mono text-vermilion text-xs">D.</span><br>申报表精简版（作品简介 / 创新点 / 教育价值）</div>
+      <div class="border border-rule p-4 font-sc text-[13.5px] text-ink/90"><span class="font-mono text-vermilion text-xs">E.</span><br>现场 3 分钟讲解稿</div>
+    </div>
+  </section>
+
+  <!-- ===================== 署名 + ornament ===================== -->
+  <footer class="mt-12 border-t-2 border-ink pt-6">
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-display font-bold text-ink text-lg">玩教具评论 · 编辑部</p>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mt-1">撰文 / 设计组 — 市级评审专刊</p>
+      </div>
+      <div class="text-vermilion font-display text-2xl tracking-[0.5em]">❧ ✦ ❧</div>
+      <div class="text-center sm:text-right">
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink">原创不可复制 · 现场可演示</p>
+        <p class="font-mono text-[11px] uppercase tracking-widest text-subink mt-1 tabnum">© 2026 · 全文完 — A4</p>
+      </div>
+    </div>
+    <p class="text-center font-sc text-[12px] text-subink/80 mt-5 italic">「教师退后，材料前置，任务分层 —— 看得懂，记得住，觉得能推广。」</p>
+  </footer>
+
+</article>
+</main>
+</body>
+</html>
